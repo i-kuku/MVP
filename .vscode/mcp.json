@@ -1,0 +1,9 @@
+{
+	"servers": {
+		"my-mcp-server-c027cbff": {
+			"url": "https://mcp.supabase.com/mcp?project_ref=vrhujilkhtedvkhybtdx&read_only=true",
+			"type": "http"
+		}
+	},
+	"inputs": []
+}
